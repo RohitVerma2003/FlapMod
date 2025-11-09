@@ -1,0 +1,9 @@
+.canva {
+  width: 90vw;
+  height: 60vh;
+  max-width: 900px;
+  max-height: 500px;
+  border: 1px solid black;
+  display: block;
+  margin: auto;
+}
